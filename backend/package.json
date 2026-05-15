@@ -1,0 +1,22 @@
+{
+  "name": "spkbd-backend",
+  "version": "1.0.0",
+  "description": "SpkBD real-time translation backend",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@deepgram/sdk": "^3.9.0",
+    "@fastify/websocket": "^10.0.1",
+    "@google-cloud/text-to-speech": "^5.6.0",
+    "deepl-node": "^1.14.0",
+    "dotenv": "^16.4.7",
+    "fastify": "^5.2.1"
+  }
+}

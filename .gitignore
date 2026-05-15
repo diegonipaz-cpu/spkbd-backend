@@ -1,0 +1,14 @@
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+
+# Backend
+backend/node_modules/
+backend/.env
+backend/google-credentials.json
+
+# Logs
+*.log
